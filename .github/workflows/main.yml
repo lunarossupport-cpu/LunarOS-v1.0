@@ -11,7 +11,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.7' }
       - run: |
-          unzip -o LunarOS-project.zip (1)
+          unzip -o LunarOS-security-plugin-bridge-updated.zip
           cd LunarOS && gradle assembleDebug
           cp app/build/outputs/apk/debug/app-debug.apk ../LunarOS.apk
       - run: gh release create build-${{ github.run_number }} LunarOS.apk
